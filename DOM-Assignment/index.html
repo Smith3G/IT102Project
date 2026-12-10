@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student information</title>
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="Form-container">
+        <h1>Student information</h1>
+       <form id="studentForm">
+  <!--First Name field -->
+  <div class="field">
+  <label for="FirstName">First Name</label>
+  <input id="FirstName" type="text" placeholder="Alex" required/>
+  </div>
+
+  <!-- Last Name field -->
+   <div class="field">
+  <label for="LastName">Last Name</label>
+  <input id="LastName" type="text" placeholder="Johnson" required/>
+  </div>
+
+  <!-- Favorite Programming Language-->
+   <div class="field">
+  <label for="FavoriteProgrammingLanguage">Favorite Programming Language </label>
+  <input id="FavoriteProgrammingLanguage" placeholder="JavaScript" required>
+  </div>
+   
+
+  <!-- Submit button -->
+  <button type="submit">Submit</button>
+</form>
+</div>
+<div class="output">
+        <h2>Submitted Information</h2>
+         <div id="result"></div>
+</div>
+
+       <script defer src="script.js"></script>  
+</body>
+</html>
